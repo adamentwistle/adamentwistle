@@ -25,6 +25,16 @@ two lines inside claude code:
 /plugin install legwork@legwork
 ```
 
+### the new one
+
+<a href="https://github.com/adamentwistle/thumbless">
+  <img src="assets/thumbless.svg" width="100%" alt="thumbless: your phone, hands free. say it once. it taps, types and scrolls, and asks before it sends." />
+</a>
+
+picking up my phone is the easiest way to lose my focus, so i built [**thumbless**](https://github.com/adamentwistle/thumbless). you say what you want done, it opens the app and does the tapping, then checks with you before it sends anything. works in the android apps you already have, and from your computer over mcp.
+
+free to use, bring your own key (claude, gpt, gemini, grok). [grab the apk](https://github.com/adamentwistle/thumbless/releases/latest).
+
 ### the rest
 
 - [**fable-skills**](https://github.com/adamentwistle/fable-skills): 39 engineering-discipline skills. on a blind-graded benchmark of single-turn answers across nine task areas, opus 5 went from 90% to 95% with the two or three relevant skills loaded. fable 5.1 bare scored 94%.
