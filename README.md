@@ -25,7 +25,7 @@ two lines inside claude code:
 /plugin install legwork@legwork
 ```
 
-### the new one
+### the new ones
 
 <a href="https://github.com/adamentwistle/thumbless">
   <img src="assets/thumbless.svg" width="100%" alt="thumbless: your phone, hands free. say it once. it taps, types and scrolls, and asks before it sends." />
@@ -34,6 +34,12 @@ two lines inside claude code:
 picking up my phone is the easiest way to lose my focus, so i built [**thumbless**](https://github.com/adamentwistle/thumbless). you say what you want done, it opens the app and does the tapping, then checks with you before it sends anything. works in the android apps you already have, and from your computer over mcp.
 
 free to use, bring your own key (claude, gpt, gemini, grok). [grab the apk](https://github.com/adamentwistle/thumbless/releases/latest).
+
+<a href="https://github.com/adamentwistle/fingerless">
+  <img src="assets/fingerless.svg" width="100%" alt="fingerless: your computer, hands free. ask once. it uses your apps, and asks before it sends." />
+</a>
+
+[**fingerless**](https://github.com/adamentwistle/fingerless) is the desktop half. type or say what you want done and it uses the apps on your computer, then checks with you before it sends anything. pair it with thumbless and either one can use the other. it's early, and it needs linux with hyprland.
 
 ### the rest
 
